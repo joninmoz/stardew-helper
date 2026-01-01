@@ -1,0 +1,341 @@
+{
+  "festivals": [
+    {
+      "id": "egg_festival",
+      "name": "Egg Festival",
+      "season": "spring",
+      "day": 13,
+      "time": { "start": "9:00 AM", "end": "2:00 PM" },
+      "location": "Pelican Town Square",
+      "description": "A springtime celebration featuring an egg hunt competition.",
+      "activities": [
+        {
+          "name": "Egg Hunt",
+          "description": "Collect colored eggs around town in 50 seconds. Need 9 eggs to win (solo)."
+        }
+      ],
+      "rewards": {
+        "firstWin": "Straw Hat",
+        "subsequentWins": "Prize Ticket"
+      },
+      "shopItems": [
+        { "name": "Strawberry Seeds", "price": 100 },
+        { "name": "Lawn Flamingo", "price": 400 },
+        { "name": "Plush Bunny", "price": 2000 }
+      ],
+      "tips": ["Buy Strawberry Seeds - excellent Spring crop!", "Egg layout differs between odd/even years"]
+    },
+    {
+      "id": "desert_festival",
+      "name": "Desert Festival",
+      "season": "spring",
+      "startDay": 15,
+      "endDay": 17,
+      "multiDay": true,
+      "time": { "start": "10:00 AM", "end": "2:00 AM" },
+      "location": "Calico Desert",
+      "description": "Three-day desert celebration with racing, Skull Cavern challenges, and vendors.",
+      "activities": [
+        {
+          "name": "Camel Racing",
+          "description": "Bet on racers. Bet on Escar-go first time for 100 Calico Eggs."
+        },
+        {
+          "name": "Skull Cavern Expeditions",
+          "description": "Complete Marlon's quests for Calico Eggs."
+        }
+      ],
+      "currency": "Calico Eggs",
+      "tips": ["Requires repaired bus", "Calico Eggs don't carry over to next year", "Time passes - feed animals manually"]
+    },
+    {
+      "id": "flower_dance",
+      "name": "Flower Dance",
+      "season": "spring",
+      "day": 24,
+      "time": { "start": "9:00 AM", "end": "2:00 PM" },
+      "location": "Cindersap Forest (west of Wizard's Tower)",
+      "description": "A romantic dance where villagers pair up. You can ask someone to dance.",
+      "activities": [
+        {
+          "name": "Dancing",
+          "description": "Ask a bachelor/bachelorette to dance. Requires 4+ hearts friendship."
+        }
+      ],
+      "rewards": {
+        "dancing": "+250 friendship points with dance partner"
+      },
+      "shopItems": [
+        { "name": "Rarecrow #5", "price": 2500 },
+        { "name": "Seasonal Decorations", "price": 50 }
+      ],
+      "tips": ["Need 4 hearts with someone to dance", "Divorced spouses will refuse"]
+    },
+    {
+      "id": "luau",
+      "name": "Luau",
+      "season": "summer",
+      "day": 11,
+      "time": { "start": "9:00 AM", "end": "2:00 PM" },
+      "location": "The Beach",
+      "description": "Beach party with communal potluck soup. The Governor tastes it!",
+      "activities": [
+        {
+          "name": "Potluck Contribution",
+          "description": "Add an ingredient to the soup before the tasting."
+        }
+      ],
+      "potluckResults": {
+        "best": {
+          "items": ["Iridium Starfruit", "Gold Ancient Fruit", "Quality Wines"],
+          "effect": "+120 friendship with all villagers"
+        },
+        "good": {
+          "items": ["Silver Melon", "Quality Vegetables"],
+          "effect": "+60 friendship"
+        },
+        "bad": {
+          "items": ["Joja Cola", "Salmonberry"],
+          "effect": "-50 friendship"
+        },
+        "secret": {
+          "items": ["Mayor's Lucky Purple Shorts"],
+          "effect": "Unique reaction!"
+        }
+      },
+      "tips": ["High quality crops give best results", "Cooked dishes don't count"]
+    },
+    {
+      "id": "trout_derby",
+      "name": "Trout Derby",
+      "season": "summer",
+      "startDay": 20,
+      "endDay": 21,
+      "multiDay": true,
+      "time": { "start": "6:10 AM", "end": "2:00 AM" },
+      "location": "Cindersap Forest (river near Marnie's)",
+      "description": "Two-day fishing competition for Rainbow Trout and Golden Tags.",
+      "activities": [
+        {
+          "name": "Trout Fishing",
+          "description": "Catch Rainbow Trout for 33% chance of Golden Tag each."
+        }
+      ],
+      "rewards": {
+        "firstExchange": "Tent Kit",
+        "otherPrizes": ["Bucket Hat", "Crab Pot", "Diamond", "Mounted Trout"]
+      },
+      "tips": ["Golden Tags carry over between days/years", "Use Challenge Bait for efficiency"]
+    },
+    {
+      "id": "moonlight_jellies",
+      "name": "Dance of the Moonlight Jellies",
+      "season": "summer",
+      "day": 28,
+      "time": { "start": "10:00 PM", "end": "12:00 AM" },
+      "location": "The Beach (docks)",
+      "description": "Watch bioluminescent jellyfish migrate through the ocean at night.",
+      "activities": [
+        {
+          "name": "Jellyfish Viewing",
+          "description": "Gather at the docks to watch the beautiful migration cutscene."
+        }
+      ],
+      "shopItems": [
+        { "name": "Moonlight Jellies Banner", "price": 800 },
+        { "name": "Seafoam Pudding", "price": 5000 }
+      ],
+      "tips": ["Beach inaccessible before 10 PM", "No competition - just enjoy the show"]
+    },
+    {
+      "id": "stardew_valley_fair",
+      "name": "Stardew Valley Fair",
+      "season": "fall",
+      "day": 16,
+      "time": { "start": "9:00 AM", "end": "3:00 PM" },
+      "location": "Pelican Town",
+      "description": "The biggest annual festival with games, Grange Display, and prizes.",
+      "activities": [
+        {
+          "name": "Grange Display",
+          "description": "Display up to 9 items to be judged. First place (90+ pts) = 1000 Star Tokens."
+        },
+        {
+          "name": "Fishing Minigame",
+          "description": "50g entry, earn tokens per fish caught."
+        },
+        {
+          "name": "Slingshot Minigame",
+          "description": "Hit targets for tokens. 4x multiplier at 100% accuracy."
+        },
+        {
+          "name": "Spinning Wheel",
+          "description": "Bet tokens on green or orange."
+        }
+      ],
+      "currency": "Star Tokens",
+      "rewards": {
+        "stardrop": { "cost": 2000, "note": "One-time purchase, permanent energy boost" },
+        "otherPrizes": ["Rarecrow", "Furniture", "Decorations"]
+      },
+      "tips": ["Star Tokens don't carry over to next year", "Get the Stardrop first!", "Gus gives free Survival Burgers"]
+    },
+    {
+      "id": "spirits_eve",
+      "name": "Spirit's Eve",
+      "season": "fall",
+      "day": 27,
+      "time": { "start": "10:00 PM", "end": "11:50 PM" },
+      "location": "Pelican Town",
+      "description": "Halloween celebration with a haunted maze created by the Wizard.",
+      "activities": [
+        {
+          "name": "Haunted Maze",
+          "description": "Navigate through the Wizard's maze to reach the treasure."
+        }
+      ],
+      "rewards": {
+        "oddYears": "Golden Pumpkin (sells for 2500g)",
+        "evenYears": "Prize Ticket"
+      },
+      "shopItems": [
+        { "name": "Jack-O-Lantern", "price": 750 },
+        { "name": "Jack-O-Lantern Recipe", "price": 2000 },
+        { "name": "Rarecrow #2", "price": 5000 }
+      ],
+      "tips": ["Maze layout changes odd/even years", "Glow Ring helps in dark passages"]
+    },
+    {
+      "id": "festival_of_ice",
+      "name": "Festival of Ice",
+      "season": "winter",
+      "day": 8,
+      "time": { "start": "9:00 AM", "end": "2:00 PM" },
+      "location": "Cindersap Forest",
+      "description": "Winter celebration with ice sculptures and an ice fishing competition.",
+      "activities": [
+        {
+          "name": "Ice Fishing Contest",
+          "description": "Compete against Pam, Willy, and Elliott. Catch 5+ fish to win."
+        }
+      ],
+      "rewards": {
+        "firstWin": "Barbed Hook + Dressed Spinner + Magnet + Sailor's Cap",
+        "subsequentWins": "Prize Ticket"
+      },
+      "shopItems": [
+        { "name": "Rarecrow #1", "price": 5000 },
+        { "name": "Tree of the Winter Star", "price": 5000 }
+      ],
+      "tips": ["Uses festival rod - your equipment doesn't apply", "Only fish from frozen lake/forest pond count"]
+    },
+    {
+      "id": "squidfest",
+      "name": "SquidFest",
+      "season": "winter",
+      "startDay": 12,
+      "endDay": 13,
+      "multiDay": true,
+      "time": { "start": "6:10 AM", "end": "2:00 AM" },
+      "location": "The Beach",
+      "description": "Two-day squid fishing event with tiered rewards.",
+      "activities": [
+        {
+          "name": "Squid Fishing",
+          "description": "Catch squid to reach reward tiers. Counter resets daily."
+        }
+      ],
+      "rewardTiers": {
+        "day1": [
+          { "tier": "Copper", "squid": 1, "reward": "20 Deluxe Bait" },
+          { "tier": "Iron", "squid": 3, "reward": "Dish O' The Sea + 10 Winter Seeds" },
+          { "tier": "Gold", "squid": 5, "reward": "Pearl + 3 Coffee" },
+          { "tier": "Iridium", "squid": 8, "reward": "Squid Kid Portrait" }
+        ],
+        "day2": [
+          { "tier": "Copper", "squid": 2, "reward": "Trap Bobber" },
+          { "tier": "Iron", "squid": 5, "reward": "Dish O' The Sea + 15 Winter Seeds" },
+          { "tier": "Gold", "squid": 7, "reward": "Treasure Chest" },
+          { "tier": "Iridium", "squid": 10, "reward": "Squid Hat" }
+        ]
+      },
+      "tips": ["Counter resets each day", "Craft Squid Bait beforehand"]
+    },
+    {
+      "id": "night_market",
+      "name": "Night Market",
+      "season": "winter",
+      "startDay": 15,
+      "endDay": 17,
+      "multiDay": true,
+      "time": { "start": "5:00 PM", "end": "2:00 AM" },
+      "location": "The Beach",
+      "description": "Three-night traveling market with unique vendors and submarine fishing.",
+      "activities": [
+        {
+          "name": "Fishing Submarine",
+          "description": "1000g ride. Catch exclusive deep-sea fish: Midnight Squid, Spook Fish, Blobfish."
+        },
+        {
+          "name": "Mermaid Show",
+          "description": "Solve the clam shell puzzle for a Pearl reward."
+        }
+      ],
+      "vendors": [
+        { "name": "Desert Trader", "specialty": "Free coffee each night" },
+        { "name": "Famous Painter Lupini", "specialty": "Rotating paintings (1200g each)" },
+        { "name": "Magic Shop Boat", "specialty": "Seeds, hats, Iridium Fireplace (15000g)" }
+      ],
+      "tips": ["Shops/homes stay open (unlike other festivals)", "Different villagers each night", "Get the Pearl from mermaid puzzle"]
+    },
+    {
+      "id": "feast_of_winter_star",
+      "name": "Feast of the Winter Star",
+      "season": "winter",
+      "day": 25,
+      "time": { "start": "9:00 AM", "end": "2:00 PM" },
+      "location": "Pelican Town",
+      "description": "Holiday celebration with Secret Santa-style gift exchange.",
+      "activities": [
+        {
+          "name": "Gift Exchange",
+          "description": "Give a gift to your assigned villager (announced Winter 18). Receive one too!"
+        }
+      ],
+      "giftMechanics": {
+        "announcementDay": 18,
+        "friendshipMultiplier": 5,
+        "note": "Gifts given are worth 5x normal friendship points"
+      },
+      "tips": ["Check your mailbox on Winter 18 for your assigned person", "Give a loved gift for maximum friendship boost"]
+    }
+  ],
+  "seasonalOverview": {
+    "spring": [
+      { "day": 13, "event": "Egg Festival" },
+      { "day": 15, "event": "Desert Festival (Day 1)" },
+      { "day": 16, "event": "Desert Festival (Day 2)" },
+      { "day": 17, "event": "Desert Festival (Day 3)" },
+      { "day": 24, "event": "Flower Dance" }
+    ],
+    "summer": [
+      { "day": 11, "event": "Luau" },
+      { "day": 20, "event": "Trout Derby (Day 1)" },
+      { "day": 21, "event": "Trout Derby (Day 2)" },
+      { "day": 28, "event": "Dance of the Moonlight Jellies" }
+    ],
+    "fall": [
+      { "day": 16, "event": "Stardew Valley Fair" },
+      { "day": 27, "event": "Spirit's Eve" }
+    ],
+    "winter": [
+      { "day": 8, "event": "Festival of Ice" },
+      { "day": 12, "event": "SquidFest (Day 1)" },
+      { "day": 13, "event": "SquidFest (Day 2)" },
+      { "day": 15, "event": "Night Market (Day 1)" },
+      { "day": 16, "event": "Night Market (Day 2)" },
+      { "day": 17, "event": "Night Market (Day 3)" },
+      { "day": 25, "event": "Feast of the Winter Star" }
+    ]
+  }
+}

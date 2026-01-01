@@ -1,0 +1,513 @@
+{
+  "seasonInfo": {
+    "daysPerSeason": 28,
+    "lastDayFormula": "28 - growthDays + 1",
+    "note": "Growth time = nights needed. A 4-day crop planted Day 1 is ready Day 5."
+  },
+  "crops": {
+    "spring": [
+      {
+        "id": "carrot",
+        "name": "Carrot",
+        "growthDays": 3,
+        "lastDayToPlant": 25,
+        "regrows": false,
+        "image": "images/crops/carrot.png",
+        "notes": "Added in 1.6, high energy value"
+      },
+      {
+        "id": "parsnip",
+        "name": "Parsnip",
+        "growthDays": 4,
+        "lastDayToPlant": 24,
+        "regrows": false,
+        "image": "images/crops/parsnip.png",
+        "notes": "Starter crop"
+      },
+      {
+        "id": "garlic",
+        "name": "Garlic",
+        "growthDays": 4,
+        "lastDayToPlant": 24,
+        "regrows": false,
+        "image": "images/crops/garlic.png",
+        "notes": "Year 2+ at Pierre's"
+      },
+      {
+        "id": "tulip",
+        "name": "Tulip",
+        "growthDays": 6,
+        "lastDayToPlant": 22,
+        "regrows": false,
+        "image": "images/crops/tulip.png",
+        "notes": "Flower"
+      },
+      {
+        "id": "kale",
+        "name": "Kale",
+        "growthDays": 6,
+        "lastDayToPlant": 22,
+        "regrows": false,
+        "image": "images/crops/kale.png",
+        "notes": "Good XP crop"
+      },
+      {
+        "id": "potato",
+        "name": "Potato",
+        "growthDays": 6,
+        "lastDayToPlant": 22,
+        "regrows": false,
+        "image": "images/crops/potato.png",
+        "notes": "~25% chance extra potato"
+      },
+      {
+        "id": "blue_jazz",
+        "name": "Blue Jazz",
+        "growthDays": 7,
+        "lastDayToPlant": 21,
+        "regrows": false,
+        "image": "images/crops/blue_jazz.png",
+        "notes": "Flower"
+      },
+      {
+        "id": "unmilled_rice",
+        "name": "Unmilled Rice",
+        "growthDays": 8,
+        "lastDayToPlant": 20,
+        "regrows": false,
+        "image": "images/crops/unmilled_rice.png",
+        "notes": "6 days if irrigated (near water)"
+      },
+      {
+        "id": "strawberry",
+        "name": "Strawberry",
+        "growthDays": 8,
+        "lastDayToPlant": 20,
+        "regrows": true,
+        "regrowDays": 4,
+        "image": "images/crops/strawberry.png",
+        "notes": "Buy at Egg Festival"
+      },
+      {
+        "id": "green_bean",
+        "name": "Green Bean",
+        "growthDays": 10,
+        "lastDayToPlant": 18,
+        "regrows": true,
+        "regrowDays": 3,
+        "image": "images/crops/green_bean.png",
+        "notes": "Trellis crop"
+      },
+      {
+        "id": "coffee_bean",
+        "name": "Coffee Bean",
+        "growthDays": 10,
+        "lastDayToPlant": 18,
+        "regrows": true,
+        "regrowDays": 2,
+        "multiSeason": ["spring", "summer"],
+        "image": "images/crops/coffee_bean.png",
+        "notes": "Continues into Summer"
+      },
+      {
+        "id": "cauliflower",
+        "name": "Cauliflower",
+        "growthDays": 12,
+        "lastDayToPlant": 16,
+        "regrows": false,
+        "image": "images/crops/cauliflower.png",
+        "notes": "Can form Giant Crop"
+      },
+      {
+        "id": "rhubarb",
+        "name": "Rhubarb",
+        "growthDays": 13,
+        "lastDayToPlant": 15,
+        "regrows": false,
+        "image": "images/crops/rhubarb.png",
+        "notes": "Buy at Oasis (Desert)"
+      }
+    ],
+    "summer": [
+      {
+        "id": "wheat",
+        "name": "Wheat",
+        "growthDays": 4,
+        "lastDayToPlant": 24,
+        "regrows": false,
+        "multiSeason": ["summer", "fall"],
+        "image": "images/crops/wheat.png",
+        "notes": "Continues into Fall"
+      },
+      {
+        "id": "hot_pepper",
+        "name": "Hot Pepper",
+        "growthDays": 5,
+        "lastDayToPlant": 23,
+        "regrows": true,
+        "regrowDays": 3,
+        "image": "images/crops/hot_pepper.png",
+        "notes": "Continuous harvest"
+      },
+      {
+        "id": "radish",
+        "name": "Radish",
+        "growthDays": 6,
+        "lastDayToPlant": 22,
+        "regrows": false,
+        "image": "images/crops/radish.png",
+        "notes": ""
+      },
+      {
+        "id": "summer_squash",
+        "name": "Summer Squash",
+        "growthDays": 6,
+        "lastDayToPlant": 22,
+        "regrows": true,
+        "regrowDays": 3,
+        "image": "images/crops/summer_squash.png",
+        "notes": "Added in 1.6"
+      },
+      {
+        "id": "poppy",
+        "name": "Poppy",
+        "growthDays": 7,
+        "lastDayToPlant": 21,
+        "regrows": false,
+        "image": "images/crops/poppy.png",
+        "notes": "Flower"
+      },
+      {
+        "id": "summer_spangle",
+        "name": "Summer Spangle",
+        "growthDays": 8,
+        "lastDayToPlant": 20,
+        "regrows": false,
+        "image": "images/crops/summer_spangle.png",
+        "notes": "Flower"
+      },
+      {
+        "id": "sunflower",
+        "name": "Sunflower",
+        "growthDays": 8,
+        "lastDayToPlant": 20,
+        "regrows": false,
+        "multiSeason": ["summer", "fall"],
+        "image": "images/crops/sunflower.png",
+        "notes": "Continues into Fall"
+      },
+      {
+        "id": "red_cabbage",
+        "name": "Red Cabbage",
+        "growthDays": 9,
+        "lastDayToPlant": 19,
+        "regrows": false,
+        "image": "images/crops/red_cabbage.png",
+        "notes": "Year 2+ at Pierre's"
+      },
+      {
+        "id": "hops",
+        "name": "Hops",
+        "growthDays": 11,
+        "lastDayToPlant": 17,
+        "regrows": true,
+        "regrowDays": 1,
+        "image": "images/crops/hops.png",
+        "notes": "Trellis crop, daily harvest"
+      },
+      {
+        "id": "tomato",
+        "name": "Tomato",
+        "growthDays": 11,
+        "lastDayToPlant": 17,
+        "regrows": true,
+        "regrowDays": 4,
+        "image": "images/crops/tomato.png",
+        "notes": "5% chance extra tomato"
+      },
+      {
+        "id": "melon",
+        "name": "Melon",
+        "growthDays": 12,
+        "lastDayToPlant": 16,
+        "regrows": false,
+        "image": "images/crops/melon.png",
+        "notes": "Can form Giant Crop"
+      },
+      {
+        "id": "blueberry",
+        "name": "Blueberry",
+        "growthDays": 13,
+        "lastDayToPlant": 15,
+        "regrows": true,
+        "regrowDays": 4,
+        "image": "images/crops/blueberry.png",
+        "notes": "3+ berries per harvest"
+      },
+      {
+        "id": "starfruit",
+        "name": "Starfruit",
+        "growthDays": 13,
+        "lastDayToPlant": 15,
+        "regrows": false,
+        "image": "images/crops/starfruit.png",
+        "notes": "Buy at Oasis, high value"
+      },
+      {
+        "id": "corn",
+        "name": "Corn",
+        "growthDays": 14,
+        "lastDayToPlant": 14,
+        "regrows": true,
+        "regrowDays": 4,
+        "multiSeason": ["summer", "fall"],
+        "image": "images/crops/corn.png",
+        "notes": "Continues into Fall"
+      }
+    ],
+    "fall": [
+      {
+        "id": "bok_choy",
+        "name": "Bok Choy",
+        "growthDays": 4,
+        "lastDayToPlant": 24,
+        "regrows": false,
+        "image": "images/crops/bok_choy.png",
+        "notes": ""
+      },
+      {
+        "id": "eggplant",
+        "name": "Eggplant",
+        "growthDays": 5,
+        "lastDayToPlant": 23,
+        "regrows": true,
+        "regrowDays": 5,
+        "image": "images/crops/eggplant.png",
+        "notes": "0.2% chance extra"
+      },
+      {
+        "id": "beet",
+        "name": "Beet",
+        "growthDays": 6,
+        "lastDayToPlant": 22,
+        "regrows": false,
+        "image": "images/crops/beet.png",
+        "notes": "Sugar source"
+      },
+      {
+        "id": "amaranth",
+        "name": "Amaranth",
+        "growthDays": 7,
+        "lastDayToPlant": 21,
+        "regrows": false,
+        "image": "images/crops/amaranth.png",
+        "notes": ""
+      },
+      {
+        "id": "cranberries",
+        "name": "Cranberries",
+        "growthDays": 7,
+        "lastDayToPlant": 21,
+        "regrows": true,
+        "regrowDays": 5,
+        "image": "images/crops/cranberries.png",
+        "notes": "2+ berries, 10% extra chance"
+      },
+      {
+        "id": "artichoke",
+        "name": "Artichoke",
+        "growthDays": 8,
+        "lastDayToPlant": 20,
+        "regrows": false,
+        "image": "images/crops/artichoke.png",
+        "notes": "Year 2+ at Pierre's"
+      },
+      {
+        "id": "broccoli",
+        "name": "Broccoli",
+        "growthDays": 8,
+        "lastDayToPlant": 20,
+        "regrows": true,
+        "regrowDays": 4,
+        "image": "images/crops/broccoli.png",
+        "notes": "Added in 1.6"
+      },
+      {
+        "id": "grape",
+        "name": "Grape",
+        "growthDays": 10,
+        "lastDayToPlant": 18,
+        "regrows": true,
+        "regrowDays": 3,
+        "image": "images/crops/grape.png",
+        "notes": "Trellis crop"
+      },
+      {
+        "id": "yam",
+        "name": "Yam",
+        "growthDays": 10,
+        "lastDayToPlant": 18,
+        "regrows": false,
+        "image": "images/crops/yam.png",
+        "notes": ""
+      },
+      {
+        "id": "fairy_rose",
+        "name": "Fairy Rose",
+        "growthDays": 12,
+        "lastDayToPlant": 16,
+        "regrows": false,
+        "image": "images/crops/fairy_rose.png",
+        "notes": "Flower, best for honey"
+      },
+      {
+        "id": "pumpkin",
+        "name": "Pumpkin",
+        "growthDays": 13,
+        "lastDayToPlant": 15,
+        "regrows": false,
+        "image": "images/crops/pumpkin.png",
+        "notes": "Can form Giant Crop"
+      },
+      {
+        "id": "sweet_gem_berry",
+        "name": "Sweet Gem Berry",
+        "growthDays": 24,
+        "lastDayToPlant": 4,
+        "regrows": false,
+        "image": "images/crops/sweet_gem_berry.png",
+        "notes": "Rare Seed from Traveling Cart - plant early!"
+      }
+    ],
+    "winter": [
+      {
+        "id": "powdermelon",
+        "name": "Powdermelon",
+        "growthDays": 7,
+        "lastDayToPlant": 21,
+        "regrows": false,
+        "image": "images/crops/powdermelon.png",
+        "notes": "Added in 1.6, can form Giant Crop"
+      },
+      {
+        "id": "fiber_seeds",
+        "name": "Fiber Seeds",
+        "growthDays": 7,
+        "lastDayToPlant": 21,
+        "regrows": false,
+        "image": "images/crops/fiber.png",
+        "notes": "Grows in all seasons"
+      }
+    ],
+    "multiSeason": [
+      {
+        "id": "ancient_fruit",
+        "name": "Ancient Fruit",
+        "growthDays": 28,
+        "regrows": true,
+        "regrowDays": 7,
+        "seasons": ["spring", "summer", "fall"],
+        "lastDayToPlant": {
+          "spring": 1,
+          "summer": 1,
+          "fall": 1
+        },
+        "image": "images/crops/ancient_fruit.png",
+        "notes": "Best planted on Spring 1 for maximum harvests"
+      },
+      {
+        "id": "coffee_bean_multi",
+        "name": "Coffee Bean",
+        "growthDays": 10,
+        "regrows": true,
+        "regrowDays": 2,
+        "seasons": ["spring", "summer"],
+        "lastDayToPlant": {
+          "spring": 18,
+          "summer": 18
+        },
+        "image": "images/crops/coffee_bean.png",
+        "notes": "Continues growing between Spring/Summer"
+      },
+      {
+        "id": "corn_multi",
+        "name": "Corn",
+        "growthDays": 14,
+        "regrows": true,
+        "regrowDays": 4,
+        "seasons": ["summer", "fall"],
+        "lastDayToPlant": {
+          "summer": 14,
+          "fall": 14
+        },
+        "image": "images/crops/corn.png",
+        "notes": "Continues growing between Summer/Fall"
+      },
+      {
+        "id": "sunflower_multi",
+        "name": "Sunflower",
+        "growthDays": 8,
+        "regrows": false,
+        "seasons": ["summer", "fall"],
+        "lastDayToPlant": {
+          "summer": 20,
+          "fall": 20
+        },
+        "image": "images/crops/sunflower.png",
+        "notes": "Grows in Summer and Fall"
+      },
+      {
+        "id": "wheat_multi",
+        "name": "Wheat",
+        "growthDays": 4,
+        "regrows": false,
+        "seasons": ["summer", "fall"],
+        "lastDayToPlant": {
+          "summer": 24,
+          "fall": 24
+        },
+        "image": "images/crops/wheat.png",
+        "notes": "Grows in Summer and Fall"
+      }
+    ]
+  },
+  "lastDayQuickReference": {
+    "spring": {
+      "15": ["Rhubarb"],
+      "16": ["Cauliflower"],
+      "18": ["Green Bean", "Coffee Bean"],
+      "20": ["Strawberry", "Unmilled Rice"],
+      "21": ["Blue Jazz"],
+      "22": ["Kale", "Potato", "Tulip"],
+      "24": ["Parsnip", "Garlic"],
+      "25": ["Carrot"]
+    },
+    "summer": {
+      "14": ["Corn"],
+      "15": ["Blueberry", "Starfruit"],
+      "16": ["Melon"],
+      "17": ["Tomato", "Hops"],
+      "19": ["Red Cabbage"],
+      "20": ["Summer Spangle", "Sunflower"],
+      "21": ["Poppy"],
+      "22": ["Radish", "Summer Squash"],
+      "23": ["Hot Pepper"],
+      "24": ["Wheat"]
+    },
+    "fall": {
+      "4": ["Sweet Gem Berry"],
+      "14": ["Corn"],
+      "15": ["Pumpkin"],
+      "16": ["Fairy Rose"],
+      "18": ["Grape", "Yam"],
+      "20": ["Artichoke", "Broccoli", "Sunflower"],
+      "21": ["Amaranth", "Cranberries"],
+      "22": ["Beet"],
+      "23": ["Eggplant"],
+      "24": ["Bok Choy", "Wheat"]
+    },
+    "winter": {
+      "21": ["Powdermelon", "Fiber Seeds"]
+    }
+  }
+}

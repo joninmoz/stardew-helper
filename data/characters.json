@@ -1,0 +1,661 @@
+{
+  "villagers": [
+    {
+      "id": "abigail",
+      "name": "Abigail",
+      "birthday": { "season": "fall", "day": 13 },
+      "marriageable": true,
+      "image": "images/characters/abigail.png",
+      "lovedGifts": [
+        { "name": "Amethyst", "image": "images/items/amethyst.png" },
+        { "name": "Banana Pudding", "image": "images/items/banana_pudding.png" },
+        { "name": "Blackberry Cobbler", "image": "images/items/blackberry_cobbler.png" },
+        { "name": "Chocolate Cake", "image": "images/items/chocolate_cake.png" },
+        { "name": "Pufferfish", "image": "images/items/pufferfish.png" },
+        { "name": "Pumpkin", "image": "images/items/pumpkin.png" },
+        { "name": "Spicy Eel", "image": "images/items/spicy_eel.png" }
+      ],
+      "likedGifts": [
+        { "name": "Quartz", "image": "images/items/quartz.png" }
+      ]
+    },
+    {
+      "id": "alex",
+      "name": "Alex",
+      "birthday": { "season": "summer", "day": 13 },
+      "marriageable": true,
+      "image": "images/characters/alex.png",
+      "lovedGifts": [
+        { "name": "Complete Breakfast", "image": "images/items/complete_breakfast.png" },
+        { "name": "Salmon Dinner", "image": "images/items/salmon_dinner.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Eggs", "image": "images/items/egg.png" }
+      ]
+    },
+    {
+      "id": "caroline",
+      "name": "Caroline",
+      "birthday": { "season": "winter", "day": 7 },
+      "marriageable": false,
+      "image": "images/characters/caroline.png",
+      "lovedGifts": [
+        { "name": "Fish Taco", "image": "images/items/fish_taco.png" },
+        { "name": "Green Tea", "image": "images/items/green_tea.png" },
+        { "name": "Summer Spangle", "image": "images/items/summer_spangle.png" },
+        { "name": "Tropical Curry", "image": "images/items/tropical_curry.png" }
+      ],
+      "likedGifts": [
+        { "name": "Daffodil", "image": "images/items/daffodil.png" },
+        { "name": "Tea Leaves", "image": "images/items/tea_leaves.png" }
+      ]
+    },
+    {
+      "id": "clint",
+      "name": "Clint",
+      "birthday": { "season": "winter", "day": 26 },
+      "marriageable": false,
+      "image": "images/characters/clint.png",
+      "lovedGifts": [
+        { "name": "Amethyst", "image": "images/items/amethyst.png" },
+        { "name": "Aquamarine", "image": "images/items/aquamarine.png" },
+        { "name": "Artichoke Dip", "image": "images/items/artichoke_dip.png" },
+        { "name": "Emerald", "image": "images/items/emerald.png" },
+        { "name": "Fiddlehead Risotto", "image": "images/items/fiddlehead_risotto.png" },
+        { "name": "Gold Bar", "image": "images/items/gold_bar.png" },
+        { "name": "Iridium Bar", "image": "images/items/iridium_bar.png" },
+        { "name": "Jade", "image": "images/items/jade.png" },
+        { "name": "Omni Geode", "image": "images/items/omni_geode.png" },
+        { "name": "Ruby", "image": "images/items/ruby.png" },
+        { "name": "Topaz", "image": "images/items/topaz.png" }
+      ],
+      "likedGifts": [
+        { "name": "Copper Bar", "image": "images/items/copper_bar.png" },
+        { "name": "Iron Bar", "image": "images/items/iron_bar.png" }
+      ]
+    },
+    {
+      "id": "demetrius",
+      "name": "Demetrius",
+      "birthday": { "season": "summer", "day": 19 },
+      "marriageable": false,
+      "image": "images/characters/demetrius.png",
+      "lovedGifts": [
+        { "name": "Bean Hotpot", "image": "images/items/bean_hotpot.png" },
+        { "name": "Ice Cream", "image": "images/items/ice_cream.png" },
+        { "name": "Rice Pudding", "image": "images/items/rice_pudding.png" },
+        { "name": "Strawberry", "image": "images/items/strawberry.png" }
+      ],
+      "likedGifts": [
+        { "name": "Purple Mushroom", "image": "images/items/purple_mushroom.png" }
+      ]
+    },
+    {
+      "id": "dwarf",
+      "name": "Dwarf",
+      "birthday": { "season": "summer", "day": 22 },
+      "marriageable": false,
+      "image": "images/characters/dwarf.png",
+      "lovedGifts": [
+        { "name": "Amethyst", "image": "images/items/amethyst.png" },
+        { "name": "Aquamarine", "image": "images/items/aquamarine.png" },
+        { "name": "Emerald", "image": "images/items/emerald.png" },
+        { "name": "Jade", "image": "images/items/jade.png" },
+        { "name": "Lava Eel", "image": "images/items/lava_eel.png" },
+        { "name": "Lemon Stone", "image": "images/items/lemon_stone.png" },
+        { "name": "Omni Geode", "image": "images/items/omni_geode.png" },
+        { "name": "Ruby", "image": "images/items/ruby.png" },
+        { "name": "Topaz", "image": "images/items/topaz.png" }
+      ],
+      "likedGifts": [
+        { "name": "Cave Carrot", "image": "images/items/cave_carrot.png" },
+        { "name": "Quartz", "image": "images/items/quartz.png" }
+      ]
+    },
+    {
+      "id": "elliott",
+      "name": "Elliott",
+      "birthday": { "season": "fall", "day": 5 },
+      "marriageable": true,
+      "image": "images/characters/elliott.png",
+      "lovedGifts": [
+        { "name": "Crab Cakes", "image": "images/items/crab_cakes.png" },
+        { "name": "Duck Feather", "image": "images/items/duck_feather.png" },
+        { "name": "Lobster", "image": "images/items/lobster.png" },
+        { "name": "Pomegranate", "image": "images/items/pomegranate.png" },
+        { "name": "Squid Ink", "image": "images/items/squid_ink.png" },
+        { "name": "Tom Kha Soup", "image": "images/items/tom_kha_soup.png" }
+      ],
+      "likedGifts": [
+        { "name": "Octopus", "image": "images/items/octopus.png" },
+        { "name": "Squid", "image": "images/items/squid.png" }
+      ]
+    },
+    {
+      "id": "emily",
+      "name": "Emily",
+      "birthday": { "season": "spring", "day": 27 },
+      "marriageable": true,
+      "image": "images/characters/emily.png",
+      "lovedGifts": [
+        { "name": "Amethyst", "image": "images/items/amethyst.png" },
+        { "name": "Aquamarine", "image": "images/items/aquamarine.png" },
+        { "name": "Cloth", "image": "images/items/cloth.png" },
+        { "name": "Emerald", "image": "images/items/emerald.png" },
+        { "name": "Jade", "image": "images/items/jade.png" },
+        { "name": "Ruby", "image": "images/items/ruby.png" },
+        { "name": "Survival Burger", "image": "images/items/survival_burger.png" },
+        { "name": "Topaz", "image": "images/items/topaz.png" },
+        { "name": "Wool", "image": "images/items/wool.png" }
+      ],
+      "likedGifts": [
+        { "name": "Daffodil", "image": "images/items/daffodil.png" },
+        { "name": "Quartz", "image": "images/items/quartz.png" }
+      ]
+    },
+    {
+      "id": "evelyn",
+      "name": "Evelyn",
+      "birthday": { "season": "winter", "day": 20 },
+      "marriageable": false,
+      "image": "images/characters/evelyn.png",
+      "lovedGifts": [
+        { "name": "Beet", "image": "images/items/beet.png" },
+        { "name": "Chocolate Cake", "image": "images/items/chocolate_cake.png" },
+        { "name": "Diamond", "image": "images/items/diamond.png" },
+        { "name": "Fairy Rose", "image": "images/items/fairy_rose.png" },
+        { "name": "Stuffing", "image": "images/items/stuffing.png" },
+        { "name": "Tulip", "image": "images/items/tulip.png" }
+      ],
+      "likedGifts": [
+        { "name": "Daffodil", "image": "images/items/daffodil.png" }
+      ]
+    },
+    {
+      "id": "george",
+      "name": "George",
+      "birthday": { "season": "fall", "day": 24 },
+      "marriageable": false,
+      "image": "images/characters/george.png",
+      "lovedGifts": [
+        { "name": "Fried Mushroom", "image": "images/items/fried_mushroom.png" },
+        { "name": "Leek", "image": "images/items/leek.png" }
+      ],
+      "likedGifts": [
+        { "name": "Daffodil", "image": "images/items/daffodil.png" }
+      ]
+    },
+    {
+      "id": "gus",
+      "name": "Gus",
+      "birthday": { "season": "summer", "day": 8 },
+      "marriageable": false,
+      "image": "images/characters/gus.png",
+      "lovedGifts": [
+        { "name": "Diamond", "image": "images/items/diamond.png" },
+        { "name": "Escargot", "image": "images/items/escargot.png" },
+        { "name": "Fish Taco", "image": "images/items/fish_taco.png" },
+        { "name": "Orange", "image": "images/items/orange.png" },
+        { "name": "Tropical Curry", "image": "images/items/tropical_curry.png" }
+      ],
+      "likedGifts": [
+        { "name": "Daffodil", "image": "images/items/daffodil.png" },
+        { "name": "Truffle", "image": "images/items/truffle.png" }
+      ]
+    },
+    {
+      "id": "haley",
+      "name": "Haley",
+      "birthday": { "season": "spring", "day": 14 },
+      "marriageable": true,
+      "image": "images/characters/haley.png",
+      "lovedGifts": [
+        { "name": "Coconut", "image": "images/items/coconut.png" },
+        { "name": "Fruit Salad", "image": "images/items/fruit_salad.png" },
+        { "name": "Pink Cake", "image": "images/items/pink_cake.png" },
+        { "name": "Sunflower", "image": "images/items/sunflower.png" }
+      ],
+      "likedGifts": [
+        { "name": "Daffodil", "image": "images/items/daffodil.png" }
+      ]
+    },
+    {
+      "id": "harvey",
+      "name": "Harvey",
+      "birthday": { "season": "winter", "day": 14 },
+      "marriageable": true,
+      "image": "images/characters/harvey.png",
+      "lovedGifts": [
+        { "name": "Coffee", "image": "images/items/coffee.png" },
+        { "name": "Pickles", "image": "images/items/pickles.png" },
+        { "name": "Super Meal", "image": "images/items/super_meal.png" },
+        { "name": "Truffle Oil", "image": "images/items/truffle_oil.png" },
+        { "name": "Wine", "image": "images/items/wine.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Fruit", "image": "images/items/fruit.png" }
+      ]
+    },
+    {
+      "id": "jas",
+      "name": "Jas",
+      "birthday": { "season": "summer", "day": 4 },
+      "marriageable": false,
+      "image": "images/characters/jas.png",
+      "lovedGifts": [
+        { "name": "Ancient Doll", "image": "images/items/ancient_doll.png" },
+        { "name": "Fairy Box", "image": "images/items/fairy_box.png" },
+        { "name": "Fairy Rose", "image": "images/items/fairy_rose.png" },
+        { "name": "Pink Cake", "image": "images/items/pink_cake.png" },
+        { "name": "Plum Pudding", "image": "images/items/plum_pudding.png" }
+      ],
+      "likedGifts": [
+        { "name": "Coconut", "image": "images/items/coconut.png" },
+        { "name": "Daffodil", "image": "images/items/daffodil.png" }
+      ]
+    },
+    {
+      "id": "jodi",
+      "name": "Jodi",
+      "birthday": { "season": "fall", "day": 11 },
+      "marriageable": false,
+      "image": "images/characters/jodi.png",
+      "lovedGifts": [
+        { "name": "Chocolate Cake", "image": "images/items/chocolate_cake.png" },
+        { "name": "Crispy Bass", "image": "images/items/crispy_bass.png" },
+        { "name": "Diamond", "image": "images/items/diamond.png" },
+        { "name": "Eggplant Parmesan", "image": "images/items/eggplant_parmesan.png" },
+        { "name": "Fried Eel", "image": "images/items/fried_eel.png" },
+        { "name": "Pancakes", "image": "images/items/pancakes.png" },
+        { "name": "Rhubarb Pie", "image": "images/items/rhubarb_pie.png" },
+        { "name": "Vegetable Medley", "image": "images/items/vegetable_medley.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Eggs", "image": "images/items/egg.png" },
+        { "name": "All Fruit", "image": "images/items/fruit.png" },
+        { "name": "All Milk", "image": "images/items/milk.png" }
+      ]
+    },
+    {
+      "id": "kent",
+      "name": "Kent",
+      "birthday": { "season": "spring", "day": 4 },
+      "marriageable": false,
+      "availableYear": 2,
+      "image": "images/characters/kent.png",
+      "lovedGifts": [
+        { "name": "Fiddlehead Risotto", "image": "images/items/fiddlehead_risotto.png" },
+        { "name": "Roasted Hazelnuts", "image": "images/items/roasted_hazelnuts.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Eggs", "image": "images/items/egg.png" },
+        { "name": "All Fruit", "image": "images/items/fruit.png" },
+        { "name": "Daffodil", "image": "images/items/daffodil.png" }
+      ]
+    },
+    {
+      "id": "krobus",
+      "name": "Krobus",
+      "birthday": { "season": "winter", "day": 1 },
+      "marriageable": false,
+      "roommateEligible": true,
+      "image": "images/characters/krobus.png",
+      "lovedGifts": [
+        { "name": "Diamond", "image": "images/items/diamond.png" },
+        { "name": "Iridium Bar", "image": "images/items/iridium_bar.png" },
+        { "name": "Pumpkin", "image": "images/items/pumpkin.png" },
+        { "name": "Void Egg", "image": "images/items/void_egg.png" },
+        { "name": "Void Mayonnaise", "image": "images/items/void_mayonnaise.png" },
+        { "name": "Wild Horseradish", "image": "images/items/wild_horseradish.png" }
+      ],
+      "likedGifts": [
+        { "name": "Gold Bar", "image": "images/items/gold_bar.png" },
+        { "name": "Quartz", "image": "images/items/quartz.png" }
+      ]
+    },
+    {
+      "id": "leah",
+      "name": "Leah",
+      "birthday": { "season": "winter", "day": 23 },
+      "marriageable": true,
+      "image": "images/characters/leah.png",
+      "lovedGifts": [
+        { "name": "Goat Cheese", "image": "images/items/goat_cheese.png" },
+        { "name": "Poppyseed Muffin", "image": "images/items/poppyseed_muffin.png" },
+        { "name": "Salad", "image": "images/items/salad.png" },
+        { "name": "Stir Fry", "image": "images/items/stir_fry.png" },
+        { "name": "Truffle", "image": "images/items/truffle.png" },
+        { "name": "Vegetable Medley", "image": "images/items/vegetable_medley.png" },
+        { "name": "Wine", "image": "images/items/wine.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Eggs", "image": "images/items/egg.png" },
+        { "name": "All Fruit", "image": "images/items/fruit.png" },
+        { "name": "All Milk", "image": "images/items/milk.png" }
+      ]
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "birthday": { "season": "summer", "day": 26 },
+      "marriageable": false,
+      "image": "images/characters/leo.png",
+      "lovedGifts": [
+        { "name": "Duck Feather", "image": "images/items/duck_feather.png" },
+        { "name": "Mango", "image": "images/items/mango.png" },
+        { "name": "Ostrich Egg", "image": "images/items/ostrich_egg.png" },
+        { "name": "Parrot Egg", "image": "images/items/parrot_egg.png" },
+        { "name": "Poi", "image": "images/items/poi.png" }
+      ],
+      "likedGifts": [
+        { "name": "Dragon Tooth", "image": "images/items/dragon_tooth.png" },
+        { "name": "Nautilus Shell", "image": "images/items/nautilus_shell.png" }
+      ]
+    },
+    {
+      "id": "lewis",
+      "name": "Lewis",
+      "birthday": { "season": "spring", "day": 7 },
+      "marriageable": false,
+      "image": "images/characters/lewis.png",
+      "lovedGifts": [
+        { "name": "Autumn's Bounty", "image": "images/items/autumns_bounty.png" },
+        { "name": "Glazed Yams", "image": "images/items/glazed_yams.png" },
+        { "name": "Green Tea", "image": "images/items/green_tea.png" },
+        { "name": "Hot Pepper", "image": "images/items/hot_pepper.png" },
+        { "name": "Vegetable Medley", "image": "images/items/vegetable_medley.png" }
+      ],
+      "likedGifts": [
+        { "name": "Blueberry", "image": "images/items/blueberry.png" },
+        { "name": "Cactus Fruit", "image": "images/items/cactus_fruit.png" },
+        { "name": "Coconut", "image": "images/items/coconut.png" }
+      ]
+    },
+    {
+      "id": "linus",
+      "name": "Linus",
+      "birthday": { "season": "winter", "day": 3 },
+      "marriageable": false,
+      "image": "images/characters/linus.png",
+      "lovedGifts": [
+        { "name": "Blueberry Tart", "image": "images/items/blueberry_tart.png" },
+        { "name": "Cactus Fruit", "image": "images/items/cactus_fruit.png" },
+        { "name": "Coconut", "image": "images/items/coconut.png" },
+        { "name": "Dish O' The Sea", "image": "images/items/dish_o_the_sea.png" },
+        { "name": "Yam", "image": "images/items/yam.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Foraged Items", "image": "images/items/foraged.png" },
+        { "name": "All Mushrooms", "image": "images/items/mushroom.png" }
+      ]
+    },
+    {
+      "id": "marnie",
+      "name": "Marnie",
+      "birthday": { "season": "fall", "day": 18 },
+      "marriageable": false,
+      "image": "images/characters/marnie.png",
+      "lovedGifts": [
+        { "name": "Diamond", "image": "images/items/diamond.png" },
+        { "name": "Farmer's Lunch", "image": "images/items/farmers_lunch.png" },
+        { "name": "Pink Cake", "image": "images/items/pink_cake.png" },
+        { "name": "Pumpkin Pie", "image": "images/items/pumpkin_pie.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Eggs", "image": "images/items/egg.png" },
+        { "name": "All Milk", "image": "images/items/milk.png" },
+        { "name": "Quartz", "image": "images/items/quartz.png" }
+      ]
+    },
+    {
+      "id": "maru",
+      "name": "Maru",
+      "birthday": { "season": "summer", "day": 10 },
+      "marriageable": true,
+      "image": "images/characters/maru.png",
+      "lovedGifts": [
+        { "name": "Battery Pack", "image": "images/items/battery_pack.png" },
+        { "name": "Cauliflower", "image": "images/items/cauliflower.png" },
+        { "name": "Cheese Cauliflower", "image": "images/items/cheese_cauliflower.png" },
+        { "name": "Diamond", "image": "images/items/diamond.png" },
+        { "name": "Gold Bar", "image": "images/items/gold_bar.png" },
+        { "name": "Iridium Bar", "image": "images/items/iridium_bar.png" },
+        { "name": "Miner's Treat", "image": "images/items/miners_treat.png" },
+        { "name": "Pepper Poppers", "image": "images/items/pepper_poppers.png" },
+        { "name": "Rhubarb Pie", "image": "images/items/rhubarb_pie.png" },
+        { "name": "Strawberry", "image": "images/items/strawberry.png" }
+      ],
+      "likedGifts": [
+        { "name": "Copper Bar", "image": "images/items/copper_bar.png" },
+        { "name": "Iron Bar", "image": "images/items/iron_bar.png" },
+        { "name": "Quartz", "image": "images/items/quartz.png" }
+      ]
+    },
+    {
+      "id": "pam",
+      "name": "Pam",
+      "birthday": { "season": "spring", "day": 18 },
+      "marriageable": false,
+      "image": "images/characters/pam.png",
+      "lovedGifts": [
+        { "name": "Beer", "image": "images/items/beer.png" },
+        { "name": "Cactus Fruit", "image": "images/items/cactus_fruit.png" },
+        { "name": "Glazed Yams", "image": "images/items/glazed_yams.png" },
+        { "name": "Mead", "image": "images/items/mead.png" },
+        { "name": "Pale Ale", "image": "images/items/pale_ale.png" },
+        { "name": "Parsnip", "image": "images/items/parsnip.png" },
+        { "name": "Parsnip Soup", "image": "images/items/parsnip_soup.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Fruit", "image": "images/items/fruit.png" },
+        { "name": "All Milk", "image": "images/items/milk.png" },
+        { "name": "Daffodil", "image": "images/items/daffodil.png" }
+      ]
+    },
+    {
+      "id": "penny",
+      "name": "Penny",
+      "birthday": { "season": "fall", "day": 2 },
+      "marriageable": true,
+      "image": "images/characters/penny.png",
+      "lovedGifts": [
+        { "name": "Diamond", "image": "images/items/diamond.png" },
+        { "name": "Emerald", "image": "images/items/emerald.png" },
+        { "name": "Melon", "image": "images/items/melon.png" },
+        { "name": "Poppy", "image": "images/items/poppy.png" },
+        { "name": "Poppyseed Muffin", "image": "images/items/poppyseed_muffin.png" },
+        { "name": "Red Plate", "image": "images/items/red_plate.png" },
+        { "name": "Roots Platter", "image": "images/items/roots_platter.png" },
+        { "name": "Sandfish", "image": "images/items/sandfish.png" },
+        { "name": "Tom Kha Soup", "image": "images/items/tom_kha_soup.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Artifacts", "image": "images/items/artifact.png" },
+        { "name": "All Milk", "image": "images/items/milk.png" },
+        { "name": "Dandelion", "image": "images/items/dandelion.png" }
+      ]
+    },
+    {
+      "id": "pierre",
+      "name": "Pierre",
+      "birthday": { "season": "spring", "day": 26 },
+      "marriageable": false,
+      "image": "images/characters/pierre.png",
+      "lovedGifts": [
+        { "name": "Fried Calamari", "image": "images/items/fried_calamari.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Eggs", "image": "images/items/egg.png" },
+        { "name": "All Milk", "image": "images/items/milk.png" },
+        { "name": "Daffodil", "image": "images/items/daffodil.png" },
+        { "name": "Dandelion", "image": "images/items/dandelion.png" }
+      ]
+    },
+    {
+      "id": "robin",
+      "name": "Robin",
+      "birthday": { "season": "fall", "day": 21 },
+      "marriageable": false,
+      "image": "images/characters/robin.png",
+      "lovedGifts": [
+        { "name": "Goat Cheese", "image": "images/items/goat_cheese.png" },
+        { "name": "Peach", "image": "images/items/peach.png" },
+        { "name": "Spaghetti", "image": "images/items/spaghetti.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Fruit", "image": "images/items/fruit.png" },
+        { "name": "All Milk", "image": "images/items/milk.png" },
+        { "name": "Hardwood", "image": "images/items/hardwood.png" },
+        { "name": "Quartz", "image": "images/items/quartz.png" }
+      ]
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "birthday": { "season": "summer", "day": 17 },
+      "marriageable": true,
+      "image": "images/characters/sam.png",
+      "lovedGifts": [
+        { "name": "Cactus Fruit", "image": "images/items/cactus_fruit.png" },
+        { "name": "Maple Bar", "image": "images/items/maple_bar.png" },
+        { "name": "Pizza", "image": "images/items/pizza.png" },
+        { "name": "Tigerseye", "image": "images/items/tigerseye.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Eggs", "image": "images/items/egg.png" },
+        { "name": "Joja Cola", "image": "images/items/joja_cola.png" }
+      ]
+    },
+    {
+      "id": "sandy",
+      "name": "Sandy",
+      "birthday": { "season": "fall", "day": 15 },
+      "marriageable": false,
+      "image": "images/characters/sandy.png",
+      "lovedGifts": [
+        { "name": "Crocus", "image": "images/items/crocus.png" },
+        { "name": "Daffodil", "image": "images/items/daffodil.png" },
+        { "name": "Mango Sticky Rice", "image": "images/items/mango_sticky_rice.png" },
+        { "name": "Sweet Pea", "image": "images/items/sweet_pea.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Fruit", "image": "images/items/fruit.png" },
+        { "name": "Goat Milk", "image": "images/items/goat_milk.png" },
+        { "name": "Quartz", "image": "images/items/quartz.png" },
+        { "name": "Wool", "image": "images/items/wool.png" }
+      ]
+    },
+    {
+      "id": "sebastian",
+      "name": "Sebastian",
+      "birthday": { "season": "winter", "day": 10 },
+      "marriageable": true,
+      "image": "images/characters/sebastian.png",
+      "lovedGifts": [
+        { "name": "Frog Egg", "image": "images/items/frog_egg.png" },
+        { "name": "Frozen Tear", "image": "images/items/frozen_tear.png" },
+        { "name": "Obsidian", "image": "images/items/obsidian.png" },
+        { "name": "Pumpkin Soup", "image": "images/items/pumpkin_soup.png" },
+        { "name": "Sashimi", "image": "images/items/sashimi.png" },
+        { "name": "Void Egg", "image": "images/items/void_egg.png" }
+      ],
+      "likedGifts": [
+        { "name": "Flounder", "image": "images/items/flounder.png" },
+        { "name": "Quartz", "image": "images/items/quartz.png" }
+      ]
+    },
+    {
+      "id": "shane",
+      "name": "Shane",
+      "birthday": { "season": "spring", "day": 20 },
+      "marriageable": true,
+      "image": "images/characters/shane.png",
+      "lovedGifts": [
+        { "name": "Beer", "image": "images/items/beer.png" },
+        { "name": "Hot Pepper", "image": "images/items/hot_pepper.png" },
+        { "name": "Pepper Poppers", "image": "images/items/pepper_poppers.png" },
+        { "name": "Pizza", "image": "images/items/pizza.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Eggs", "image": "images/items/egg.png" },
+        { "name": "All Fruit", "image": "images/items/fruit.png" }
+      ]
+    },
+    {
+      "id": "vincent",
+      "name": "Vincent",
+      "birthday": { "season": "spring", "day": 10 },
+      "marriageable": false,
+      "image": "images/characters/vincent.png",
+      "lovedGifts": [
+        { "name": "Cranberry Candy", "image": "images/items/cranberry_candy.png" },
+        { "name": "Frog Egg", "image": "images/items/frog_egg.png" },
+        { "name": "Ginger Ale", "image": "images/items/ginger_ale.png" },
+        { "name": "Grape", "image": "images/items/grape.png" },
+        { "name": "Pink Cake", "image": "images/items/pink_cake.png" },
+        { "name": "Snail", "image": "images/items/snail.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Milk", "image": "images/items/milk.png" },
+        { "name": "Coconut", "image": "images/items/coconut.png" },
+        { "name": "Daffodil", "image": "images/items/daffodil.png" }
+      ]
+    },
+    {
+      "id": "willy",
+      "name": "Willy",
+      "birthday": { "season": "summer", "day": 24 },
+      "marriageable": false,
+      "image": "images/characters/willy.png",
+      "lovedGifts": [
+        { "name": "Catfish", "image": "images/items/catfish.png" },
+        { "name": "Diamond", "image": "images/items/diamond.png" },
+        { "name": "Gold Bar", "image": "images/items/gold_bar.png" },
+        { "name": "Iridium Bar", "image": "images/items/iridium_bar.png" },
+        { "name": "Mead", "image": "images/items/mead.png" },
+        { "name": "Octopus", "image": "images/items/octopus.png" },
+        { "name": "Pumpkin", "image": "images/items/pumpkin.png" },
+        { "name": "Sea Cucumber", "image": "images/items/sea_cucumber.png" },
+        { "name": "Sturgeon", "image": "images/items/sturgeon.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Fish", "image": "images/items/fish.png" }
+      ]
+    },
+    {
+      "id": "wizard",
+      "name": "Wizard",
+      "birthday": { "season": "winter", "day": 17 },
+      "marriageable": false,
+      "image": "images/characters/wizard.png",
+      "lovedGifts": [
+        { "name": "Purple Mushroom", "image": "images/items/purple_mushroom.png" },
+        { "name": "Solar Essence", "image": "images/items/solar_essence.png" },
+        { "name": "Super Cucumber", "image": "images/items/super_cucumber.png" },
+        { "name": "Void Essence", "image": "images/items/void_essence.png" }
+      ],
+      "likedGifts": [
+        { "name": "All Geode Minerals", "image": "images/items/geode_mineral.png" },
+        { "name": "Quartz", "image": "images/items/quartz.png" }
+      ]
+    }
+  ],
+  "universalLoves": {
+    "description": "These gifts are loved by almost all villagers",
+    "items": [
+      { "name": "Golden Pumpkin", "image": "images/items/golden_pumpkin.png", "exceptions": [] },
+      { "name": "Magic Rock Candy", "image": "images/items/magic_rock_candy.png", "exceptions": [] },
+      { "name": "Pearl", "image": "images/items/pearl.png", "exceptions": [] },
+      { "name": "Prismatic Shard", "image": "images/items/prismatic_shard.png", "exceptions": ["Haley"] },
+      { "name": "Rabbit's Foot", "image": "images/items/rabbits_foot.png", "exceptions": ["Penny"] },
+      { "name": "Stardrop Tea", "image": "images/items/stardrop_tea.png", "exceptions": [] }
+    ]
+  },
+  "giftMechanics": {
+    "lovedGiftPoints": 80,
+    "likedGiftPoints": 45,
+    "birthdayMultiplier": 8,
+    "giftsPerWeek": 2,
+    "note": "Birthday gifts receive 8x multiplier. A loved gift on birthday = 640 friendship points."
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "ores": [
+    {
+      "id": "copper_ore",
+      "name": "Copper Ore",
+      "sellPrice": 5,
+      "barSellPrice": 60,
+      "barSellPriceBlacksmith": 90,
+      "xpPerNode": 5,
+      "orePerBar": 5,
+      "smeltTime": "30 min",
+      "image": "images/mining/copper_ore.png",
+      "barImage": "images/mining/copper_bar.png",
+      "locations": [
+        { "area": "The Mines", "floors": "2-39", "bestFloor": 21, "note": "Floor 21 is small and easy to survey" },
+        { "area": "Quarry", "floors": "Surface" },
+        { "area": "Skull Cavern", "floors": "All floors" },
+        { "area": "Volcano Dungeon", "floors": "All floors" }
+      ],
+      "otherSources": ["Metal Heads", "Copper Slimes", "Geodes", "Fishing Treasure", "Panning"]
+    },
+    {
+      "id": "iron_ore",
+      "name": "Iron Ore",
+      "sellPrice": 10,
+      "barSellPrice": 120,
+      "barSellPriceBlacksmith": 180,
+      "xpPerNode": 12,
+      "orePerBar": 5,
+      "smeltTime": "2 hours",
+      "image": "images/mining/iron_ore.png",
+      "barImage": "images/mining/iron_bar.png",
+      "locations": [
+        { "area": "The Mines", "floors": "41-79", "bestFloor": "71-79", "note": "Highest iron density in frozen section" },
+        { "area": "Quarry", "floors": "Surface" },
+        { "area": "Skull Cavern", "floors": "All floors" },
+        { "area": "Volcano Dungeon", "floors": "All floors" }
+      ],
+      "otherSources": ["Metal Heads", "Stone Golems", "Iron Slimes", "Geodes", "Recycling Machine (21% from trash)"]
+    },
+    {
+      "id": "gold_ore",
+      "name": "Gold Ore",
+      "sellPrice": 25,
+      "barSellPrice": 250,
+      "barSellPriceBlacksmith": 375,
+      "xpPerNode": 18,
+      "orePerBar": 5,
+      "smeltTime": "5 hours",
+      "image": "images/mining/gold_ore.png",
+      "barImage": "images/mining/gold_bar.png",
+      "locations": [
+        { "area": "The Mines", "floors": "80-119", "note": "Primary location for gold" },
+        { "area": "Skull Cavern", "floors": "60+", "note": "Common at floors 80+" },
+        { "area": "Quarry", "floors": "Surface" }
+      ],
+      "otherSources": ["Ghosts (20% chance, 1-3 ore)", "Geodes", "Fishing Treasure", "Panning"]
+    },
+    {
+      "id": "iridium_ore",
+      "name": "Iridium Ore",
+      "sellPrice": 100,
+      "barSellPrice": 1000,
+      "barSellPriceBlacksmith": 1500,
+      "xpPerNode": 50,
+      "orePerBar": 5,
+      "smeltTime": "8 hours",
+      "image": "images/mining/iridium_ore.png",
+      "barImage": "images/mining/iridium_bar.png",
+      "locations": [
+        { "area": "Skull Cavern", "floors": "50+", "note": "Increases with depth, peaks at 100+" },
+        { "area": "Volcano Dungeon", "floors": "All floors" },
+        { "area": "Quarry", "floors": "Surface", "note": "Rare spawn" }
+      ],
+      "otherSources": ["Purple Slimes", "Iridium Bats (up to 4 ore)", "Iridium Crabs (up to 3 ore)", "Statue of Perfection (2-8 daily)", "Meteorites (10 ore)", "Magma/Omni Geodes"]
+    },
+    {
+      "id": "radioactive_ore",
+      "name": "Radioactive Ore",
+      "sellPrice": 300,
+      "barSellPrice": 3000,
+      "barSellPriceBlacksmith": 4500,
+      "xpPerNode": 18,
+      "orePerBar": 5,
+      "smeltTime": "9 hours 20 min",
+      "image": "images/mining/radioactive_ore.png",
+      "barImage": "images/mining/radioactive_bar.png",
+      "locations": [
+        { "area": "The Mines (Dangerous)", "floors": "All floors", "note": "Requires Shrine of Challenge activation" },
+        { "area": "Skull Cavern (Dangerous)", "floors": "All floors", "note": "Requires statue activation" }
+      ],
+      "otherSources": ["Only available in dangerous mode mines"],
+      "unlockCondition": "Complete 'Danger In The Deep' quest or activate Shrine of Challenge"
+    }
+  ],
+
+  "gems": [
+    {
+      "id": "prismatic_shard",
+      "name": "Prismatic Shard",
+      "sellPrice": 2000,
+      "sellPriceGemologist": 2600,
+      "xpPerNode": 150,
+      "image": "images/mining/prismatic_shard.png",
+      "locations": ["Mystic Stones", "Iridium Nodes (0.4% chance)", "Gem Nodes (rare)"],
+      "tip": "Keep one for the Galaxy Sword!"
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "sellPrice": 750,
+      "sellPriceGemologist": 975,
+      "xpPerNode": 150,
+      "image": "images/mining/diamond.png",
+      "locations": ["The Mines (50+)", "Skull Cavern", "Volcano Dungeon", "Quarry"],
+      "spawnNote": "1 in 500 stones at floor 50, increases with depth"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "sellPrice": 250,
+      "sellPriceGemologist": 325,
+      "xpPerNode": 80,
+      "image": "images/mining/ruby.png",
+      "locations": ["The Mines (80+)", "Skull Cavern", "Volcano Dungeon"]
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "sellPrice": 250,
+      "sellPriceGemologist": 325,
+      "xpPerNode": 80,
+      "image": "images/mining/emerald.png",
+      "locations": ["The Mines (80+)", "Skull Cavern", "Volcano Dungeon"]
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "sellPrice": 200,
+      "sellPriceGemologist": 260,
+      "xpPerNode": 40,
+      "image": "images/mining/jade.png",
+      "locations": ["The Mines (40+)", "Skull Cavern", "Blue Slimes"],
+      "tip": "Trade for Staircases at Desert Trader on Sundays!"
+    },
+    {
+      "id": "aquamarine",
+      "name": "Aquamarine",
+      "sellPrice": 180,
+      "sellPriceGemologist": 234,
+      "xpPerNode": 40,
+      "image": "images/mining/aquamarine.png",
+      "locations": ["The Mines (40-79, frozen section)", "Skull Cavern"]
+    },
+    {
+      "id": "amethyst",
+      "name": "Amethyst",
+      "sellPrice": 100,
+      "sellPriceGemologist": 130,
+      "xpPerNode": 16,
+      "image": "images/mining/amethyst.png",
+      "locations": ["The Mines (all floors)", "Skull Cavern"]
+    },
+    {
+      "id": "topaz",
+      "name": "Topaz",
+      "sellPrice": 80,
+      "sellPriceGemologist": 104,
+      "xpPerNode": 16,
+      "image": "images/mining/topaz.png",
+      "locations": ["The Mines (all floors)", "Skull Cavern", "Volcano Dungeon"]
+    }
+  ],
+
+  "monsters": [
+    {
+      "id": "dust_sprite",
+      "name": "Dust Sprite",
+      "location": "The Mines (41-79)",
+      "combatXp": 2,
+      "hp": 40,
+      "image": "images/mining/dust_sprite.png",
+      "drops": [
+        { "item": "Coal", "chance": "50%" },
+        { "item": "Coffee Bean", "chance": "1%" },
+        { "item": "Crystal Fruit", "chance": "2%" },
+        { "item": "Frozen Tear", "chance": "2%" },
+        { "item": "Diamond", "chance": "0.05%", "condition": "After floor 120" }
+      ],
+      "tip": "Best monster for coal farming! Kill 500 for Burglar Ring."
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "location": "The Mines (51-79)",
+      "combatXp": 15,
+      "hp": 96,
+      "image": "images/mining/ghost.gif",
+      "drops": [
+        { "item": "Gold Ore", "chance": "20%", "quantity": "1-3" },
+        { "item": "Solar Essence", "chance": "75%" }
+      ],
+      "tip": "Good source of gold ore in the frozen section."
+    },
+    {
+      "id": "purple_slime",
+      "name": "Purple Slime",
+      "location": "Skull Cavern",
+      "combatXp": 10,
+      "hp": 410,
+      "image": "images/mining/purple_slime.png",
+      "drops": [
+        { "item": "Iridium Ore", "chance": "Common" },
+        { "item": "Iridium Bar", "chance": "Rare" }
+      ],
+      "tip": "Primary source of iridium from monsters."
+    },
+    {
+      "id": "iridium_bat",
+      "name": "Iridium Bat",
+      "location": "Skull Cavern (deep floors)",
+      "combatXp": 15,
+      "hp": 300,
+      "image": "images/mining/iridium_bat.png",
+      "drops": [
+        { "item": "Iridium Ore", "chance": "High", "quantity": "1-4" },
+        { "item": "Solar Essence", "chance": "Common" }
+      ],
+      "tip": "Found in deep Skull Cavern, excellent iridium source."
+    },
+    {
+      "id": "serpent",
+      "name": "Serpent",
+      "location": "Skull Cavern",
+      "combatXp": 20,
+      "hp": 150,
+      "image": "images/mining/serpent.gif",
+      "drops": [
+        { "item": "Void Essence", "chance": "Common" },
+        { "item": "Spicy Eel", "chance": "2%" },
+        { "item": "Bomb", "chance": "15%" }
+      ],
+      "tip": "Fast and dangerous! Drops useful Spicy Eel for luck buff."
+    },
+    {
+      "id": "metal_head",
+      "name": "Metal Head",
+      "location": "The Mines (80-119)",
+      "combatXp": 6,
+      "hp": 48,
+      "image": "images/mining/metal_head.gif",
+      "drops": [
+        { "item": "Copper Ore", "chance": "25%" },
+        { "item": "Iron Ore", "chance": "25%" },
+        { "item": "Coal", "chance": "15%" }
+      ],
+      "tip": "Good passive source of copper and iron."
+    },
+    {
+      "id": "shadow_brute",
+      "name": "Shadow Brute",
+      "location": "The Mines (80-119)",
+      "combatXp": 15,
+      "hp": 160,
+      "image": "images/mining/shadow_brute.gif",
+      "drops": [
+        { "item": "Void Essence", "chance": "75%" },
+        { "item": "Coal", "chance": "15%" }
+      ],
+      "tip": "Strong but good void essence source."
+    }
+  ],
+
+  "mineLocations": [
+    {
+      "id": "the_mines",
+      "name": "The Mines",
+      "image": "images/mining/the_mines.png",
+      "totalFloors": 120,
+      "sections": [
+        {
+          "floors": "1-39",
+          "theme": "Earth",
+          "primaryOre": "Copper",
+          "gems": ["Amethyst", "Topaz", "Quartz", "Earth Crystal"],
+          "geodes": "Regular Geode",
+          "monsters": ["Green Slime", "Duggy", "Bug", "Rock Crab", "Stone Golem", "Bat"]
+        },
+        {
+          "floors": "40-79",
+          "theme": "Frozen",
+          "primaryOre": "Iron",
+          "gems": ["Aquamarine", "Jade", "Frozen Tear"],
+          "geodes": "Frozen Geode",
+          "monsters": ["Frost Jelly", "Frost Bat", "Dust Sprite", "Ghost", "Skeleton"]
+        },
+        {
+          "floors": "80-119",
+          "theme": "Lava",
+          "primaryOre": "Gold",
+          "gems": ["Ruby", "Emerald", "Fire Quartz", "Diamond"],
+          "geodes": "Magma Geode",
+          "monsters": ["Red Sludge", "Lava Bat", "Lava Crab", "Shadow Brute", "Shadow Shaman", "Metal Head"]
+        }
+      ],
+      "elevator": "Unlocks every 5 floors",
+      "tips": [
+        "Floor 120 contains the Skull Key",
+        "Every 10th floor has no enemies and contains treasure",
+        "Infested floors have more monsters but better rewards"
+      ]
+    },
+    {
+      "id": "skull_cavern",
+      "name": "Skull Cavern",
+      "image": "images/mining/skull_cavern.png",
+      "totalFloors": "Infinite",
+      "unlock": "Skull Key from floor 120 of The Mines",
+      "location": "Calico Desert (northwest corner)",
+      "primaryOre": "Iridium",
+      "features": [
+        "No elevator - always start from floor 1",
+        "Shafts drop 3-15 floors (20% chance instead of ladder)",
+        "Iridium spawns increase dramatically with depth",
+        "Prehistoric floors contain dinosaurs"
+      ],
+      "monsters": ["Purple Slime", "Serpent", "Mummy", "Iridium Bat", "Iridium Crab", "Pepper Rex"],
+      "tips": [
+        "Bring staircases and mega bombs for deep runs",
+        "High luck days = more iridium nodes",
+        "Use Desert Warp Totem for early morning starts",
+        "Spicy Eel gives +1 Luck and Speed"
+      ]
+    },
+    {
+      "id": "volcano_dungeon",
+      "name": "Volcano Dungeon",
+      "image": "images/mining/volcano_dungeon.png",
+      "totalFloors": 10,
+      "unlock": "Reach Ginger Island, use watering can on lava",
+      "location": "North end of Ginger Island",
+      "uniqueResource": "Cinder Shards",
+      "features": [
+        "Floor 10 contains the Forge for enchanting",
+        "All ore types available (Copper through Iridium)",
+        "Golden Walnuts hidden in rocks and crates",
+        "Random floor layouts each visit"
+      ],
+      "monsters": ["Magma Duggy", "Tiger Slime", "Magma Sparker", "Lava Lurk", "Hot Head"],
+      "tips": [
+        "Collect 17 Golden Walnuts from the dungeon",
+        "The Forge can enchant weapons and tools",
+        "Cinder Shards needed for Forge upgrades"
+      ]
+    },
+    {
+      "id": "quarry_mine",
+      "name": "Quarry Mine",
+      "image": "images/mining/quarry_mine.png",
+      "totalFloors": 1,
+      "unlock": "Complete Crafts Room bundles (or Joja)",
+      "location": "Cave entrance on left side of Quarry",
+      "features": [
+        "Single long floor",
+        "Contains Golden Scythe at the end",
+        "Entering unlocks Dungeon Floors in regular mines"
+      ],
+      "monsters": ["Haunted Skull", "Copper Slime", "Iron Slime"],
+      "tips": [
+        "Get the Golden Scythe - improved harvesting!",
+        "Good source of Copper and Iron Slimes"
+      ]
+    }
+  ],
+
+  "xpStrategies": [
+    {
+      "title": "Skull Cavern Deep Runs",
+      "description": "Iridium nodes give 50 XP each - the highest ore XP. Deep floors (100+) have abundant iridium.",
+      "xpPotential": "High",
+      "difficulty": "Hard"
+    },
+    {
+      "title": "Diamond Node Hunting",
+      "description": "Diamond nodes give 150 XP - highest gem XP. Spawn rate increases with depth in The Mines.",
+      "xpPotential": "Medium-High",
+      "difficulty": "Medium"
+    },
+    {
+      "title": "Floor 21 Copper Farming",
+      "description": "Floor 21 is small and packed with copper nodes (5 XP each). Reset by taking elevator.",
+      "xpPotential": "Medium",
+      "difficulty": "Easy"
+    },
+    {
+      "title": "Bomb Mining",
+      "description": "Bombs still award full Mining XP. Use Mega Bombs in ore-dense areas for fast XP.",
+      "xpPotential": "High",
+      "difficulty": "Medium"
+    }
+  ],
+
+  "professions": {
+    "level5": [
+      {
+        "name": "Miner",
+        "effect": "+1 ore per vein",
+        "tip": "More ore means more XP from processing. Great for early-mid game."
+      },
+      {
+        "name": "Geologist",
+        "effect": "Chance for gems to appear in pairs",
+        "tip": "Better for gem-focused players."
+      }
+    ],
+    "level10Miner": [
+      {
+        "name": "Blacksmith",
+        "effect": "Metal bars worth 50% more",
+        "tip": "Best for profit - Iridium Bars sell for 1,500g!"
+      },
+      {
+        "name": "Prospector",
+        "effect": "Coal drops doubled",
+        "tip": "Good if you smelt a lot and need coal."
+      }
+    ],
+    "level10Geologist": [
+      {
+        "name": "Excavator",
+        "effect": "Geode find chance doubled",
+        "tip": "More geodes = more minerals and artifacts."
+      },
+      {
+        "name": "Gemologist",
+        "effect": "Gems worth 30% more",
+        "tip": "Good synergy with Geologist for gem selling."
+      }
+    ]
+  }
+}
